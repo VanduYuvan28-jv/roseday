@@ -1,0 +1,267 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to bottom, #ffb6c1, #ffe4e1);
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* Floating Roses */
+.roses {
+    position: fixed;
+    top: -10px;
+    width: 100%;
+    font-size: 30px;
+    animation: float 10s linear infinite;
+}
+
+@keyframes float {
+    from { transform: translateY(0); }
+    to { transform: translateY(100vh); }
+}
+
+.container {
+    padding: 40px 20px;
+}
+
+h1 {
+    font-size: 3em;
+    color: #c2185b;
+}
+
+h2 {
+    font-size: 2.5em;
+    color: #880e4f;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #ff69b4; }
+    to { text-shadow: 0 0 25px #ff1493; }
+}
+
+.message {
+    font-size: 1.3em;
+    color: #5c0a2e;
+    margin: 30px 0;
+}
+
+/* Gallery */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    padding: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    transition: transform 0.4s;
+}
+
+.gallery img:hover {
+    transform: scale(1.08);
+}
+
+.footer {
+    margin-top: 30px;
+    font-size: 1.2em;
+    color: #880e4f;
+}
+
+.music-btn {
+    background: #c2185b;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.1em;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 20px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
+
+.music-btn:hover {
+    background: #880e4f;
+}
+
+.falling {
+    position: fixed;
+    top: -10%;
+    font-size: 24px;
+    animation: fall linear infinite;
+    pointer-events: none;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh);
+    }
+}
+
+.rose-btn {
+    background: transparent;
+    border: 2px solid #c2185b;
+    color: #c2185b;
+    padding: 12px 25px;
+    font-size: 1.2em;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 30px;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 5px #ff69b4; }
+    50% { box-shadow: 0 0 20px #ff1493; }
+    100% { box-shadow: 0 0 5px #ff69b4; }
+}
+
+/* Popup */
+.popup {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.popup-content {
+    background: #fff0f5;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    max-width: 400px;
+    animation: pop 0.4s ease;
+}
+
+@keyframes pop {
+    from {
+        transform: scale(0.6);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.popup-content h3 {
+    color: #c2185b;
+}
+
+.popup-content p {
+    color: #5c0a2e;
+    font-size: 1.1em;
+}
+
+.close-text {
+    display: block;
+    margin-top: 15px;
+    font-size: 0.9em;
+    color: #888;
+}
+
+/* Password Screen */
+.lock-screen {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(to bottom, #ffb6c1, #ffe4e1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.lock-box {
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    animation: pop 0.5s ease;
+}
+
+.lock-box h2 {
+    color: #c2185b;
+}
+
+.lock-box input {
+    padding: 10px;
+    width: 200px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.lock-box button {
+    margin-top: 15px;
+    background: #c2185b;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+#errorMsg {
+    color: red;
+    margin-top: 10px;
+}
+
+
+/* Floating Gift */
+.gift {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    font-size: 40px;
+    cursor: pointer;
+    animation: floatGift 3s ease-in-out infinite;
+    z-index: 5000; /* IMPORTANT */
+}
+
+@keyframes floatGift {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0); }
+}
+
+/* Hint Popup */
+.hint-popup {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 4000;
+}
+
+.hint-box {
+    background: #fff0f5;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    animation: pop 0.4s ease;
+}
+
+.hint-box p {
+    color: #c2185b;
+    font-size: 1.1em;
+}
+
+.hint-box h3 {
+    color: #880e4f;
+    font-size: 1.5em;
+}
+
+.hint-box span {
+    font-size: 0.9em;
+    color: #777;
+}
