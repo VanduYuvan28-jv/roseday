@@ -29,6 +29,18 @@ function playMusic() {
 
 <div class="container" id="mainContent" style="display:none;">
 
+<!-- Click Me Emoji -->
+<div id="ingredient" onclick="showIngredient()">
+  <div class="emoji">😄</div>
+  <p>Click me Judy 💕<br>I'm the main ingredient here</p>
+</div>
+
+<!-- Hidden Image -->
+<div id="ingredientImage">
+  <img src="photos/main.jpg" alt="Main Ingredient">
+</div>
+
+
     <h1>Happy Rose Day</h1>
     <h2>JEEVITA 🌹</h2>
 
@@ -133,6 +145,12 @@ function closeHint() {
 }
 </script>
 
+<script>
+function showIngredient() {
+  document.getElementById("ingredientImage").style.display = "block";
+  document.getElementById("ingredient").style.display = "none";
+}
+</script>
 
 
 </body>

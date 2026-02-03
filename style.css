@@ -265,3 +265,49 @@ h2 {
     font-size: 0.9em;
     color: #777;
 }
+
+/* Click Me Emoji Box */
+#ingredient {
+  position: fixed;
+  bottom: 30px;
+  right: 20px;
+  background: rgba(255, 182, 193, 0.9);
+  padding: 12px 16px;
+  border-radius: 20px;
+  text-align: center;
+  cursor: pointer;
+  animation: float 2s infinite ease-in-out;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  z-index: 999;
+}
+
+#ingredient p {
+  margin: 5px 0 0;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.emoji {
+  font-size: 32px;
+}
+
+/* Floating animation */
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0); }
+}
+
+/* Hidden Image */
+#ingredientImage {
+  display: none;
+  text-align: center;
+  margin-top: 20px;
+}
+
+#ingredientImage img {
+  width: 80%;
+  max-width: 300px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
